@@ -54,3 +54,4 @@ jobs:
         run: terraform plan
       - name: Debug GitHub OIDC Claims
         uses: actions-oidc-debugger@v1
+        continue-on-error: true
