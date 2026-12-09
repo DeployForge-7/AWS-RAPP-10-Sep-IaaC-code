@@ -20,7 +20,7 @@ resource "aws_vpc" "main" {
 
   tags = {
     Name        = "practice-vpc"
-    Environment = "dev"
+    Environment = "development"
   }
 }
 
