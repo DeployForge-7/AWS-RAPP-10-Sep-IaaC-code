@@ -91,10 +91,6 @@ jobs:
           echo "Repository ID: $GITHUB_REPOSITORY_ID"
           echo "Repository Owner ID: $GITHUB_REPOSITORY_OWNER_ID"
 
-      - name: Debug GitHub OIDC Claims
-        uses: actions-oidc-debugger@v1
-        continue-on-error: true
-
       - name: Configure AWS credentials
         uses: aws-actions/configure-aws-credentials@v6
         with:
